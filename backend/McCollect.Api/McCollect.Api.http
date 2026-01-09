@@ -1,0 +1,6 @@
+@McCollect.Api_HostAddress = http://localhost:5197
+
+GET {{McCollect.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

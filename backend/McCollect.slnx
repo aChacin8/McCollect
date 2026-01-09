@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="McCollect.Api/McCollect.Api.csproj" />
+  <Project Path="McCollect.Application/McCollect.Application.csproj" />
+  <Project Path="McCollect.Domain/McCollect.Domain.csproj" />
+  <Project Path="McCollect.Infrastructure/McCollect.Infrastructure.csproj" />
+</Solution>

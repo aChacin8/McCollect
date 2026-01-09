@@ -10,6 +10,8 @@ CREATE TABLE dbo.Users (
 	WorkEndTime TIME,
 	Status INT NOT NULL,
 
+	IsAdmin BIT DEFAULT 0,
+
 	CreatedAt DATETIME2 NOT NULL DEFAULT SYSDATETIME(),
     DeactivatedAt DATETIME2 NULL
 )
