@@ -276,5 +276,6 @@ El archivo PDF incluye:
 
 - La lógica de negocio se mantiene en el backend
 - El frontend se limita a consumir la API y mostrar resultados
+- Importante mencionar que el backend usa user-secrets para las claves de Jwt
 - El sistema está diseñado para ser mantenible y escalable
 
