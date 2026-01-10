@@ -53,7 +53,7 @@ builder.Services.AddScoped<AdminService>();
 
 #region Authentication
 
-var jwtKey = builder.Configuration["Jwt:SecretKey"]
+var jwtKey = builder.Configuration["Jwt:Key"]
     ?? throw new InvalidOperationException("JWT Key is not configured");
 
 builder.Services.AddAuthentication(options =>
